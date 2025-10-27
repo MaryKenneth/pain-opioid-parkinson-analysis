@@ -1,0 +1,27 @@
+MIT License
+
+Copyright (c) 2025 Mary Ogbuka Kenneth
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+IMPORTANT NOTICE REGARDING DATA:
+
+This repository contains analysis code only. The underlying UK Biobank data:
+- Is not included in this repository
+- Requires separate application and approval for access
+- Must be used in accordance with UK Biobank access policies
+- Cannot be redistributed or shared
+
+Researchers wishing to reproduce this analysis must:
+1. Apply for UK Biobank data access independently
+2. Comply with all UK Biobank terms and conditions
+3. Follow appropriate ethical approval procedures
+
+For UK Biobank data access: https://www.ukbiobank.ac.uk/enable-your-research/apply-for-access
